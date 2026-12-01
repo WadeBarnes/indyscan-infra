@@ -5,6 +5,9 @@
 - Spins up all of necessary services in docker, including ELK
 - Does not include load balancer
 
+The separate Traefik proxy in `app-indyscan/docker-compose.proxy.yml` requires
+Docker Engine 19.03 or newer (Docker API v1.40 or newer).
+
 ### Elasticsearch resources
 
 The Elasticsearch container is limited to 1.5 CPUs and given a CPU share weight
